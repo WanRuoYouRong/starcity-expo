@@ -43,8 +43,12 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&el('board')?.classL
 function missing(){el('main').innerHTML='<section class="empty"><h1>暂时无法打开</h1><p>作品可能已下架，或网络暂时无法读取作品。请稍后刷新。</p><a href="./" class="button fill">浏览其他作品</a></section>';document.querySelector('.share').hidden=true}
 async function get(path){
  if(path==='/feed'){
- const r=await fetch('https://raw.githubusercontent.com/WanRuoYouRong/starcity-expo/exhibits/showcase.json?v='+Math.floor(Date.now()/30000),{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
- if(!r.ok)throw Error();rows=(await r.json()).rows;
+ const request=async(url,headers={})=>{
+ const r=await fetch(url,{headers,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(9000)});
+ if(!r.ok)throw Error();return (await r.json()).rows
+ };
+ try{rows=await request('https://raw.githubusercontent.com/WanRuoYouRong/starcity-expo/exhibits/showcase.json?v='+Math.floor(Date.now()/30000))}
+ catch{rows=await request('https://api.github.com/repos/WanRuoYouRong/starcity-expo/contents/showcase.json?ref=exhibits',{Accept:'application/vnd.github.raw+json'})}
  return {base:'https://wanruoyourong.github.io/starcity-expo',scope:'公网作品展示 · 化名发布',items:rows.map(x=>x.item)}
  }
  if(path==='/qr-square')return {png:SQUARE_QR};
@@ -81,5 +85,5 @@ async function savePoster(){
  let a=document.createElement('a');a.href=canvas.toDataURL('image/png');a.download='星城造物社-'+pageName+'.png';a.click();
  el('status').textContent='如未下载，可长按下方图片保存。';let old=el('poster');if(old)old.remove();let pic=new Image();pic.id='poster';pic.src=a.href;pic.style.width='100%';el('shareContent').append(pic)
 }
-(async()=>{try{feed=await get('/feed');link=feed.base+'/'+(mode?'?'+mode+'='+slug:'');el('scope').textContent=feed.scope==='同一局域网'?'仅限同一局域网访问':feed.scope;if(mode==='w')await view();else browse();document.title=pageName+' · 星城造物社'}catch{missing()}})()
+(async()=>{try{feed=await get('/feed');link=feed.base+'/'+(mode?'?'+mode+'='+slug:'');el('scope').textContent=feed.scope==='同一局域网'?'仅限同一局域网访问':feed.scope;if(mode==='w')await view();else browse();document.querySelector("header .share").disabled=false;document.title=pageName+' · 星城造物社'}catch{missing()}})()
 
