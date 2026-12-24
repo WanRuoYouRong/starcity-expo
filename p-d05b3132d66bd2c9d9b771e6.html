@@ -6,12 +6,39 @@
 @media(max-width:610px){.brand{font-size:17px;gap:7px}.brand i{width:30px;height:30px;font-size:20px}.crumb{font-size:13px;padding-left:8px}header{gap:8px;padding:14px 0}header button{font-size:14px;padding:7px 11px}.grid{grid-template-columns:minmax(0,1fr)}.hero{position:relative;display:block;border-radius:19px}.hero article{padding:25px 20px;position:relative;z-index:1}.hero svg{position:absolute;width:155px;bottom:-7px;right:-12px}.hero p{font-size:14px;max-width:97%;margin-bottom:22px}.hero h1{font-size:32px}.hero button,.hero .button{font-size:14px;padding:8px 12px;margin-top:10px}.label{font-size:12px}.discover{margin:18px 0 12px}#search{width:100%;max-width:100%}.folio{padding:20px;gap:12px}.folio h1{font-size:22px}.avatar{height:52px;width:52px;font-size:22px}.worktitle{padding:0 0 12px}.worktitle p{font-size:14px}.bar{padding:9px}.bar button{font-size:13px;padding:6px 9px}.board iframe{height:64dvh;min-height:355px}.panel{padding:16px}.panel .push{margin:0}#scope{float:none;display:block}.expanded iframe{height:calc(100dvh - 60px)}.meta{padding:12px}.row{gap:8px}.grid .card svg{max-height:170px}.desc{padding:13px 16px}.hero article:has(.noWorks){padding-bottom:65px}}
 
 #sheet[open]{position:fixed;top:0;bottom:0;margin:auto;max-height:90vh;overflow:auto;z-index:1000}#poster,.qr{-webkit-touch-callout:default;user-select:auto}button,a{touch-action:manipulation}#experience iframe{min-height:435px}@media(max-width:610px){.worktitle h1{font-size:26px}.worktitle{padding:12px 0}.bar button{min-height:40px}.worktitle p{margin:6px 0}#sheet{padding-bottom:calc(18px + env(safe-area-inset-bottom))}}
+
+.sample-cover{display:block;width:100%;height:auto;aspect-ratio:520/258;object-fit:cover;background:#e8eee9}
 </style><link rel="icon" href="data:,"></head>
 <body><header><a href="./" class="brand"><i>✦</i>星城造物社</a><a href="./" class="crumb">作品广场</a><button class="share" disabled onclick="sharePage()">分享</button></header>
 <main id="main">正在打开作品…</main><footer><strong>星城造物社</strong>　青少年 AI 创作营　<span id="scope"></span></footer>
 <dialog id="sheet"><button class="close" onclick="closeSheet()">关闭 ×</button><div id="shareContent"></div></dialog>
 <div id="info" role="status"></div>
 <script>const PAGE={"base":"https://starcity-expo.onrender.com","mode":"p","slug":"d05b3132d66bd2c9d9b771e6","entries":[{"slug":"b39300b7b2debcd9c3433b3b","artist":"d05b3132d66bd2c9d9b771e6","alias":"教学示例 · 色彩社","title":"晚霞调色台","category":"创意工具","description":"拖动色相、浓度和亮度，调一张自己的山间落日明信片。","approved":1797744493526}],"png":"data:image/png;base64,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"};
+// Reserve the final dimensions before fetching. Prefetch only the next row,
+// including when a category filter changes or the user scrolls back up.
+const nearScreen = typeof IntersectionObserver === 'function'
+  ? new IntersectionObserver(records => {
+      for (const {target, isIntersecting} of records) {
+        if (!isIntersecting || !target.isConnected) continue;
+        nearScreen.unobserve(target);
+        target.src = target.dataset.cover;
+        target.removeAttribute('data-cover');
+      }
+    }, {rootMargin: '180px 0px'})
+  : null;
+
+function coverImage(item) {
+  const src = escapeText(item.cover);
+  const defer = nearScreen && !src.startsWith('data:');
+  return `<img class="sample-cover" alt="" width="520" height="258" decoding="async" ${defer ? 'data-cover' : 'src'}="${src}">`;
+}
+
+function watchCovers() {
+  if (!nearScreen) return;
+  nearScreen.disconnect();
+  document.querySelectorAll('img[data-cover]').forEach(img => nearScreen.observe(img));
+}
+
 const el=x=>document.getElementById(x),escapeText=x=>String(x||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const {mode,slug,base,entries,work,png}=PAGE,wx=/MicroMessenger/i.test(navigator.userAgent);
 if(!mode){
@@ -36,13 +63,14 @@ function illustration(j,wide=false){
 const heroArt=`<svg aria-hidden="true" viewBox="0 0 470 295"><ellipse cx="234" cy="158" rx="205" ry="88" stroke="#80beac" stroke-width="2" fill="none" transform="rotate(-18 234 158)" stroke-dasharray="6 8"/><circle cx="365" cy="65" r="24" fill="#ff9474"/><circle cx="70" cy="221" r="16" fill="#70cfae"/><circle cx="234" cy="145" r="115" fill="#1b4b5d"/><g transform="translate(204 149) rotate(-14)"><rect x="-107" y="-81" height="148" width="209" rx="21" fill="#ffcf62"/><circle cx="-87" cy="-60" r="5" fill="#173748"/><circle cx="-70" cy="-60" r="5" fill="#173748"/><rect x="-90" y="-42" width="176" height="92" rx="8" fill="#fff6db"/><path d="M-42 -20L-65 4L-42 28 M-8-23L-21 31 M17-20L39 4L17 28" fill="none" stroke="#15394a" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(307 186) rotate(12)"><rect x="-63" y="-63" width="126" height="126" rx="27" fill="#8cd7bf" stroke="#13394a" stroke-width="7"/><path d="M-15-29L32 0L-15 29Z" fill="#13394a" stroke="#13394a" stroke-width="12" stroke-linejoin="round"/></g><g font-size="44" fill="#ffda81"><text x="59" y="80">✦</text><text x="387" y="180">✦</text></g></svg>`;
 function card(x){
  let path='w-'+x.slug+'.html';
- return `<article class="card"><a href="${path}" aria-label="试玩 ${escapeText(x.title)}">${illustration(Math.max(0,types.indexOf(x.category)))}<div class="desc"><span class="tag">${x.category}</span><h3>${escapeText(x.title)}</h3><p>${escapeText(x.description||'打开作品，亲手试一试。')}</p></div></a><div class="meta"><a href="p-${x.artist}.html"><i>${x.alias[0]}</i>　${x.alias}</a><a href="${path}">开始体验</a></div></article>`
+ return `<article class="card"><a href="${path}" aria-label="试玩 ${escapeText(x.title)}">${x.demo&&x.cover?coverImage(x):illustration(Math.max(0,types.indexOf(x.category)))}<div class="desc"><span class="tag">${x.category}</span><h3>${escapeText(x.title)}</h3><p>${escapeText(x.description||'打开作品，亲手试一试。')}</p></div></a><div class="meta"><a href="p-${x.artist}.html"><i>${x.alias[0]}</i>　${x.alias}</a><a href="${path}">开始体验</a></div></article>`
 }
 function renderCards(){
  const q=el('search').value.toLowerCase().trim();
  const arr=items.filter(x=>(category==='全部'||category===x.category)&&[x.title,x.description,x.alias].join(' ').toLowerCase().includes(q));
  el('resultCount').textContent=arr.length+' 件';
  el('cards').innerHTML=arr.map(card).join('')||`<div class="empty"><div class="glyph">✦</div><h2>${items.length?'没找到符合条件的作品':'等待第一件作品亮相'}</h2><p class="muted">${items.length?'换个关键词或看看其他类别。':'老师审核通过后，作品会出现在这里。'}</p>${items.length?'<button onclick="resetFilters()">清除筛选</button>':'<button onclick="location.reload()">刷新广场</button>'}</div>`;
+ watchCovers()
 }
 function resetFilters(){el('search').value='';choose('全部')}
 function choose(k){category=k;for(let x of el('filters').children)x.classList.toggle('on',x.textContent===k);renderCards()}
@@ -51,16 +79,29 @@ function browse(){
  if(mode==='p'&&!items.length)return missing();
  let profile=mode==='p';
  if(profile)pageName=items[0].alias+'的作品集';
- el('main').innerHTML=(profile?`<section class="folio"><div class="avatar">${items[0].alias[0]}</div><div><small>个人作品集</small><h1>${items[0].alias}</h1><p>已发布 ${items.length} 件作品</p></div><button class="fill" onclick="sharePage()">分享作品集 ↗</button></section>`:`<section class="hero"><article><div class="label">星城造物社　 /　 学员作品展</div><h1>把想法做成作品</h1><p>探索创意网页、小游戏和实用工具。<br>点开作品就能玩，无需注册。</p>${items.length?'<button onclick="surprise()">随机试玩　↗</button>':'<button onclick="sharePage()">分享广场　↗</button>'}</article>${heroArt}</section>`)+`<div class="row discover"><h2>${profile?'我的作品':'探索作品'}</h2><span id="resultCount"></span><input id="search" type="search" aria-label="搜索作品" placeholder="搜索作品或作者化名" oninput="renderCards()"></div><div id="filters"></div><div class="grid" id="cards"></div>`;
+ el('main').innerHTML=(profile?`<section class="folio"><div class="avatar">${items[0].alias[0]}</div><div><small>个人作品集</small><h1>${items[0].alias}</h1><p>已发布 ${items.length} 件作品</p></div><button class="fill" onclick="sharePage()">分享作品集 ↗</button></section>`:`<section class="hero"><article><div class="label">星城造物社　 /　 作品广场</div><h1>把想法做成作品</h1><p>探索创意网页、小游戏和实用工具。<br>点开作品就能玩，无需注册。</p>${items.length?'<button onclick="surprise()">随机试玩　↗</button>':'<button onclick="sharePage()">分享广场　↗</button>'}</article>${heroArt}</section>`)+`<div class="row discover"><h2>${profile?'我的作品':'探索作品'}</h2><span id="resultCount"></span><input id="search" type="search" aria-label="搜索作品" placeholder="搜索作品或作者化名" oninput="renderCards()"></div><div id="filters"></div><div class="grid" id="cards"></div>`;
+ if(!profile&&new URLSearchParams(location.search).has('demos'))el('search').value='教学示例';
  for(let k of ['全部',...types]){let b=document.createElement('button');b.textContent=k;b.onclick=()=>choose(k);el('filters').append(b)}choose('全部')
 }
 function surprise(){location.href='w-'+items[Math.floor(Math.random()*items.length)].slug+'.html'}
-function start(){if(app.kind==='html')runFrame(el('experience'),app.html,el('error'));else{el('experience').className='legacy';play(el('experience'),app)}}
+function start(){
+ const host=el('experience');
+ if(selected.demo===true){
+  // Only the publisher can mark bundled lessons as demos. They need local storage and PNG downloads.
+  const frame=document.createElement('iframe');
+  frame.title=selected.title;
+  frame.srcdoc=app.html;
+  host.replaceChildren(frame);
+  return;
+ }
+ if(app.kind==='html')runFrame(host,app.html,el('error'));
+ else{host.className='legacy';play(host,app)}
+}
 function expand(){let box=el('board');box.classList.toggle('expanded');let on=box.classList.contains('expanded');el('expand').textContent=on?'收起':'放大';document.body.style.overflow=on?'hidden':''}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&el('board')?.classList.contains('expanded'))expand()});
 function missing(){el('main').innerHTML='<section class="empty"><h1>暂时无法打开</h1><p>作品可能已下架，或网络暂时无法读取作品。请稍后刷新。</p><a href="./" class="button fill">浏览其他作品</a></section>';document.querySelector('.share').hidden=true}
 async function get(path){
- if(path==='/feed')return {base,scope:'公网作品展示 · 化名发布',items:entries};
+ if(path==='/feed')return {base,scope:base.startsWith('http://127.0.0.1')?'仅本机':'公网作品展示 · 化名发布',items:entries};
  if(path.startsWith('/play/'))return work;
  return {png}
 }
@@ -70,7 +111,7 @@ async function view(){
  el('main').innerHTML=`<section class="worktitle"><span class="tag">${selected.category}</span><h1>${escapeText(pageName)}</h1><a class="author" href="p-${selected.artist}.html">${selected.alias}　/　查看个人作品集 ↗</a><p>${escapeText(selected.description)}</p></section>
  <section class="board" id="board"><div class="bar"><b>作品体验</b><button class="push" onclick="start()">重玩</button><button id="expand" onclick="expand()">放大</button><button class="fill" onclick="sharePage()">分享</button></div><div id="experience"></div><div id="error" role="status"></div></section>
  <div class="panel row"><div><b>喜欢这个作品？</b><br><small>把体验链接或二维码发给家人。请勿在作品中输入个人信息。</small></div><button class="push fill" onclick="sharePage()">生成分享卡</button></div>${more.length?'<h2>同一作者的其他作品</h2><div class="grid">'+more.map(card).join('')+'</div>':''}`;
- start()
+ start();watchCovers()
 }
 async function sharePage(){
  let path=mode==='w'?'/qr-work/'+slug:mode==='p'?'/qr-artist/'+slug:'/qr-square';
